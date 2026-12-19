@@ -1,4 +1,4 @@
-[![Aayan Shah · Lalitpur, Nepal](./prism.svg)](https://aayanshah.me/)
+[![Aayan Shah · Hanover, NH](./prism.svg)](https://aayanshah.me/)
 
 **[Portfolio](https://aayanshah.me/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/aayan-shah/) &nbsp;·&nbsp; [Email](mailto:ashah28@colby.edu)
 
