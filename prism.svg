@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216" role="img" aria-labelledby="title desc">
+  <title id="title">Aayan Shah · Lalitpur, Nepal</title>
+  <desc id="desc">A wave of white light splits into a spectrum as it travels through a glass prism.</desc>
+  <defs>
+    <radialGradient id="night" cx="70%" cy="70%" r="74%">
+      <stop stop-color="#17253e"/><stop offset=".5" stop-color="#0d1424"/><stop offset="1" stop-color="#080b13"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".75" y2="1">
+      <stop stop-color="#f4faff" stop-opacity=".65"/><stop offset=".42" stop-color="#a5c8ff" stop-opacity=".1"/>
+      <stop offset=".82" stop-color="#b2cbff" stop-opacity=".04"/><stop offset="1" stop-color="#8aacfd" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#fbe7c0" stop-opacity="0"/><stop offset=".4" stop-color="#fff1d7"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ff655d"/><stop offset=".2" stop-color="#ffb456"/><stop offset=".36" stop-color="#ffe988"/>
+      <stop offset=".51" stop-color="#5af0b8"/><stop offset=".67" stop-color="#61d8ff"/><stop offset=".82" stop-color="#668fff"/><stop offset="1" stop-color="#ce96ff"/>
+    </linearGradient>
+    <pattern id="stars" width="283" height="156" patternUnits="userSpaceOnUse">
+      <path d="M14 18h1M65 126h1M138 36h1M231 77h1M110 13h1M186 57h1M21 131h1M175 118h1M258 99h1M91 64h1M142 142h1M36 83h1M265 24h1M221 107h1M72 153h1" stroke="#b0c7eb" stroke-linecap="round" opacity=".38"/>
+      <circle cx="213" cy="33" r="1.2" fill="#f7c784" opacity=".63"/><circle cx="115" cy="95" r="1" fill="#dce9ff" opacity=".55"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="bounds"><rect width="1080" height="216" rx="18"/></clipPath>
+    <g id="light">
+      <path d="M444 119H546 C556 119 556 111 561 119S567 134 573 119S580 83 589 119S598 162 608 119S618 94 625 119S634 134 640 119S646 114 653 119H721" stroke="url(#beam)" stroke-width="2.2" fill="none"/>
+      <g stroke-width="2.4" fill="none">
+        <path d="M721 119L812 106 1100 10" stroke="#ff746b"/>
+        <path d="M721 119L815 111 1100 42" stroke="#ffae5a"/>
+        <path d="M721 119L818 116 1100 74" stroke="#ffe385"/>
+        <path d="M721 119L821 121 1100 106" stroke="#77ebbd"/>
+        <path d="M721 119L824 126 1100 138" stroke="#78ddff"/>
+        <path d="M721 119L827 131 1100 170" stroke="#7e9eff"/>
+        <path d="M721 119L830 136 1100 202" stroke="#c799ff"/>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1080" height="216" fill="url(#night)"/>
+    <rect width="1080" height="216" fill="url(#stars)"/>
+    <g fill="none" stroke="#899bc0" opacity=".25">
+      <circle cx="770" cy="113" r="148" stroke-dasharray="1 6" stroke-width="3"/>
+      <circle cx="770" cy="113" r="130"/>
+      <ellipse cx="770" cy="113" rx="224" ry="88" transform="rotate(-24 770 113)"/>
+    </g>
+    <g stroke-linejoin="round">
+      <path d="M772 27L674 173 861 178Z" fill="url(#glass)" stroke="#c3dcff" stroke-width="1.8"/>
+      <path d="M772 27L743 146 674 173Z" fill="#c3dcff" opacity=".11"/>
+      <path d="M674 173L743 146 861 178 772 27 743 146" fill="none" stroke="#a5c5fe" opacity=".5"/>
+      <path d="M772 27L778 68 861 178Z" fill="#deedff" opacity=".2"/>
+    </g>
+    <path d="M721 119L812 106 1100 10V202L830 136Z" opacity=".16" fill="url(#spectrum)"/>
+    <use href="#light" filter="url(#glow)"/>
+    <use href="#light"/>
+    <g fill="#fffbea">
+      <circle cx="721" cy="119" r="7" filter="url(#glow)"/><circle cx="721" cy="119" r="3.25"/>
+      <circle cx="772" cy="27" r="2.2"/><circle cx="861" cy="178" r="2"/>
+    </g>
+    <text x="50" y="122" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-4" font-size="88" fill="#fbf6ed">Aayan <tspan fill="#f6ce92" font-style="italic">Shah</tspan></text>
+    <text x="56" y="165" font-family="Consolas, monospace" letter-spacing="3" font-size="18" fill="#c7cfe0">LALITPUR, NEPAL</text>
+  </g>
+</svg>
